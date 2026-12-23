@@ -1,0 +1,9 @@
+/* El Chavo: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#FFF9F4; --paper2:#F8E5DA; --field:#FFFFFF;
+  --ink:#2B1710; --soft:#573E34; --muted:#735A4F;
+  --line:#EBD2C4; --edge:#A08474;
+  --accent:#B23A26; --accent2:#8E2B1A; --on:#FFFFFF; --accent-t:#B23A26;
+  --disp:'Alfa Slab One',Georgia,serif; --sans:'Archivo',system-ui,sans-serif;
+  --dw:400; --ds:0.88; --ds3:0.86; --ls:0; --r:10px; --rb:999px;
+}
