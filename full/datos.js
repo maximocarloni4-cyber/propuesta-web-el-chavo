@@ -6,6 +6,19 @@ window.NEG={
  "tel": "03414950167",
  "pre": "plato-",
  "unico": 0,
+ "mano": {
+  "act": [
+   [
+    ".cuadro [data-sumar]",
+    ".pz"
+   ]
+  ],
+  "ped": [
+   ".letr,.cus",
+   "comanda.html",
+   "Ver la comanda"
+  ]
+ },
  "sumado": "anotado en la comanda",
  "items": [
   {
